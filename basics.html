@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Basics — Ninja Jem</title>
+<link rel="stylesheet" href="style.css">
+<script>try{if(localStorage.getItem("nj_theme")==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}</script>
+</head>
+<body>
+<header>
+  <div class="bar container">
+    <a href="index.html" class="brand">Ninja Jem</a>
+    <div class="menu">
+      <a href="index.html">Home</a>
+      <a href="learn.html">Lessons</a>
+      <a href="chords.html">Chords</a>
+      <a href="basics.html" class="active">Basics</a>
+      <a href="notes.html">Notes</a>
+      <a href="about.html">About</a>
+      <button id="theme" class="themebtn" type="button">Dark</button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Basics</h1>
+
+  <h2>How to hold the guitar</h2>
+  <ul>
+    <li>Sit on the edge of the chair, back straight, shoulders relaxed.</li>
+    <li>The body of the guitar rests on your thigh, the neck slightly raised.</li>
+    <li>The thumb of your fretting hand is behind the neck, roughly centred.</li>
+    <li>Press the strings with your fingertips next to the fret; don't kink your wrist.</li>
+  </ul>
+
+  <h2>Tuning</h2>
+  <p>Standard tuning from the thick string to the thin one: <span class="mono">E A D G B e</span>.</p>
+  <p class="muted">The easiest way is a free tuner app on your phone: play a string and it shows whether
+  you need to go higher or lower. Turn the peg until it's in tune.</p>
+
+  <h2>How to read tabs</h2>
+  <p>A tab is six lines, one per string. The bottom line is the thickest string (E),
+  the top is the thinnest (e). A number on a line is the fret, <span class="mono">0</span> is an open string.
+  Read left to right.</p>
+  <pre>
+e |-----0-----3-----|
+B |---1-----1-------|
+G |-0-----0-----0---|
+D |-----------------|
+A |-----------------|
+E |-----------------|
+</pre>
+  <p>Common technique symbols:</p>
+  <table>
+    <tr><th>Symbol</th><th>Meaning</th></tr>
+    <tr><td class="mono">h</td><td>hammer-on (sound the note by tapping the finger down)</td></tr>
+    <tr><td class="mono">p</td><td>pull-off (pull the finger off to sound a lower note)</td></tr>
+    <tr><td class="mono">/</td><td>slide up</td></tr>
+    <tr><td class="mono">\</td><td>slide down</td></tr>
+    <tr><td class="mono">b</td><td>bend</td></tr>
+    <tr><td class="mono">x</td><td>muted hit</td></tr>
+  </table>
+
+  <h2 id="metro">Metronome</h2>
+  <p>The main tool for steady rhythm. Start slow.</p>
+  <div class="box">
+    Tempo: <input type="number" id="bpm" value="80" min="40" max="200"> beats per minute
+    <button class="btn" id="mbtn" type="button" style="margin-left:8px">Start</button>
+  </div>
+</main>
+
+<footer>Ninja Jem — a student project.</footer>
+
+<script>
+  // simple metronome
+  var timer = null, audio = null;
+  function tick() {
+    if (!audio) audio = new (window.AudioContext || window.webkitAudioContext)();
+    var o = audio.createOscillator(), g = audio.createGain();
+    o.frequency.value = 1000;
+    g.gain.value = 0.2;
+    o.connect(g); g.connect(audio.destination);
+    o.start();
+    o.stop(audio.currentTime + 0.03);
+  }
+  document.getElementById("mbtn").addEventListener("click", function () {
+    var btn = this;
+    if (timer) {
+      clearInterval(timer); timer = null; btn.textContent = "Start";
+    } else {
+      var bpm = parseInt(document.getElementById("bpm").value, 10) || 80;
+      tick();
+      timer = setInterval(tick, 60000 / bpm);
+      btn.textContent = "Stop";
+    }
+  });
+</script>
+<script src="app.js"></script>
+</body>
+</html>

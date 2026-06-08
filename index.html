@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ninja Jem — learning to play guitar</title>
+<link rel="stylesheet" href="style.css">
+<script>try{if(localStorage.getItem("nj_theme")==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}</script>
+</head>
+<body>
+<header>
+  <div class="bar container">
+    <a href="index.html" class="brand">Ninja Jem</a>
+    <div class="menu">
+      <a href="index.html" class="active">Home</a>
+      <a href="learn.html">Lessons</a>
+      <a href="chords.html">Chords</a>
+      <a href="basics.html">Basics</a>
+      <a href="notes.html">Notes</a>
+      <a href="about.html">About</a>
+      <button id="theme" class="themebtn" type="button">Dark</button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Learning to play guitar</h1>
+  <p>This is a small self-teaching site. I put together a clear order here:
+  where to start, what to learn next, and how not to quit. The focus is on practice —
+  theory is kept to a minimum, only what you actually need.</p>
+
+  <div class="box">
+    <strong>Your progress:</strong> <span id="done">0</span> tasks checked.
+    <a href="learn.html" class="btn" style="margin-left:8px">Go to lessons</a>
+  </div>
+
+  <h2>How to use this</h2>
+  <ul>
+    <li>Open <a href="learn.html">Lessons</a> and work through the levels top to bottom.</li>
+    <li>If you already play a bit, scroll to your level — no one makes you start from zero.</li>
+    <li>Check off what you've done. Progress is saved in your browser.</li>
+    <li>Stuck on a chord or a term? See <a href="chords.html">Chords</a> and <a href="basics.html">Basics</a>.</li>
+    <li>Practise a little, but every day. 15 minutes a day beats 2 hours once a week.</li>
+  </ul>
+
+  <h2>What's inside</h2>
+  <ul>
+    <li><a href="learn.html">Lessons</a> — 7 levels from your first note to a simple solo.</li>
+    <li><a href="chords.html">Chords</a> — chords, the pentatonic scale and common progressions.</li>
+    <li><a href="basics.html">Basics</a> — how to hold the guitar, tune it and read tabs. Plus a metronome.</li>
+    <li><a href="notes.html">Notes</a> — a place to write down what to practise.</li>
+  </ul>
+</main>
+
+<footer>Ninja Jem — a student project. <span class="muted">Progress is stored only in your browser.</span></footer>
+
+<script>
+  // count how many tasks are checked (data is written by the Lessons page)
+  try {
+    var p = JSON.parse(localStorage.getItem("nj_progress") || "{}");
+    var n = 0;
+    for (var k in p) { if (p[k]) n++; }
+    document.getElementById("done").textContent = n;
+  } catch (e) {}
+</script>
+<script src="app.js"></script>
+</body>
+</html>

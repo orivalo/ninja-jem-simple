@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About — Ninja Jem</title>
+<link rel="stylesheet" href="style.css">
+<script>try{if(localStorage.getItem("nj_theme")==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}</script>
+</head>
+<body>
+<header>
+  <div class="bar container">
+    <a href="index.html" class="brand">Ninja Jem</a>
+    <div class="menu">
+      <a href="index.html">Home</a>
+      <a href="learn.html">Lessons</a>
+      <a href="chords.html">Chords</a>
+      <a href="basics.html">Basics</a>
+      <a href="notes.html">Notes</a>
+      <a href="about.html" class="active">About</a>
+      <button id="theme" class="themebtn" type="button">Dark</button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <h1>About</h1>
+
+  <h2>Who and why</h2>
+  <p>My name is <strong>Daniels</strong>, I'm a student. This site is my course project, and also
+  something I use myself when learning to play. When I started, it was hard to know what to focus on:
+  lots of videos, no order. I wanted a simple list: do this, then this.</p>
+
+  <h2>How it's built</h2>
+  <p>The site is built with plain HTML, CSS and a little JavaScript — no libraries and no build tools.
+  So it opens instantly and works even without the internet. Lesson progress and notes are stored
+  right in the browser (localStorage), with no server and no sign-up.</p>
+
+  <h2>The learning logic</h2>
+  <ul>
+    <li>Go from simple to hard: single notes → power chords → open chords → barre → pentatonic → soloing.</li>
+    <li>More practice, less theory. Only the theory you need right now.</li>
+    <li>You can jump to your own level — no one makes you start from zero.</li>
+    <li>A little every day beats a lot, rarely.</li>
+  </ul>
+
+  <h2>Sources</h2>
+  <p>I cross-checked the topic order and the approach with well-known schools and materials:</p>
+  <ul>
+    <li><a href="https://www.fender.com/play" target="_blank" rel="noopener">Fender Play</a></li>
+    <li><a href="https://www.guitarchalk.com/teach-guitar-in-order/" target="_blank" rel="noopener">Guitar Chalk</a></li>
+    <li><a href="https://www.justinguitar.com" target="_blank" rel="noopener">JustinGuitar</a></li>
+  </ul>
+
+  <h2>About songs</h2>
+  <p class="muted">This site does not post anyone's full tabs. For specific songs, look for tabs and
+  videos on third-party resources. All rights to the songs belong to their authors.</p>
+</main>
+
+<footer>Ninja Jem — a student project.</footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notes — Ninja Jem</title>
+<link rel="stylesheet" href="style.css">
+<script>try{if(localStorage.getItem("nj_theme")==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}</script>
+</head>
+<body>
+<header>
+  <div class="bar container">
+    <a href="index.html" class="brand">Ninja Jem</a>
+    <div class="menu">
+      <a href="index.html">Home</a>
+      <a href="learn.html">Lessons</a>
+      <a href="chords.html">Chords</a>
+      <a href="basics.html">Basics</a>
+      <a href="notes.html" class="active">Notes</a>
+      <a href="about.html">About</a>
+      <button id="theme" class="themebtn" type="button">Dark</button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Notes</h1>
+  <p>Write down what to practise, which songs to learn, where you get stuck.
+  <span class="muted">Saved automatically in your browser.</span></p>
+
+  <h2>Journal</h2>
+  <textarea id="notes" rows="10" placeholder="For example: drill the Am to C change, learn the chorus of a song..."></textarea>
+
+  <h2>Song tabs and chords</h2>
+  <p class="muted">You can paste a tab or a chord sequence you're learning here.</p>
+  <textarea id="tabs" rows="10" class="mono" placeholder="e|----------&#10;B|----------"></textarea>
+
+  <p><small id="status" class="muted">Ready.</small></p>
+</main>
+
+<footer>Ninja Jem — a student project.</footer>
+
+<script>
+  function bind(id, key) {
+    var el = document.getElementById(id);
+    el.value = localStorage.getItem(key) || "";
+    el.addEventListener("input", function () {
+      localStorage.setItem(key, el.value);
+      document.getElementById("status").textContent = "Saved.";
+    });
+  }
+  bind("notes", "nj_notes");
+  bind("tabs", "nj_tabs");
+</script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lessons — Ninja Jem</title>
+<link rel="stylesheet" href="style.css">
+<script>try{if(localStorage.getItem("nj_theme")==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}</script>
+</head>
+<body>
+<header>
+  <div class="bar container">
+    <a href="index.html" class="brand">Ninja Jem</a>
+    <div class="menu">
+      <a href="index.html">Home</a>
+      <a href="learn.html" class="active">Lessons</a>
+      <a href="chords.html">Chords</a>
+      <a href="basics.html">Basics</a>
+      <a href="notes.html">Notes</a>
+      <a href="about.html">About</a>
+      <button id="theme" class="themebtn" type="button">Dark</button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Lessons</h1>
+  <p>7 levels in order. Each has a bit of theory and a list of tasks — check them off.
+  If you already play, scroll to your level.</p>
+  <div class="box">
+    Tasks checked: <strong id="count">0 / 0</strong>.
+    <span class="muted">Saved in your browser.</span>
+  </div>
+
+  <p><strong>Levels:</strong>
+    <a href="#l0">0</a> ·
+    <a href="#l1">1</a> ·
+    <a href="#l2">2</a> ·
+    <a href="#l3">3</a> ·
+    <a href="#l4">4</a> ·
+    <a href="#l5">5</a> ·
+    <a href="#l6">6</a>
+  </p>
+
+  <!-- Level 0 -->
+  <section id="l0">
+    <h2>Level 0. Getting started</h2>
+    <p>Sit up straight, guitar on your thigh, neck slightly raised. Thumb behind the neck.
+    Press the strings with your fingertips right next to the fret. Tabs are read bottom to top:
+    the bottom line is the thick low E string.</p>
+    <div class="task"><label><input type="checkbox" data-task id="t0_0"> Tune the guitar to E A D G B e</label><span class="hint">Easiest with a free tuner app on your phone.</span></div>
+    <div class="task"><label><input type="checkbox" data-task id="t0_1"> Sit with the guitar for 2 minutes with no tension in your shoulders</label></div>
+    <div class="task"><label><input type="checkbox" data-task id="t0_2"> Fret one note so it rings cleanly, with no buzz</label><span class="hint">Buzzing? Press closer to the metal fret and a bit harder.</span></div>
+    <div class="task"><label><input type="checkbox" data-task id="t0_3"> Play each open string one by one</label></div>
+    <p class="muted"><em>Done when:</em> the guitar is in tune and every string rings clean.</p>
+  </section>
+
+  <!-- Level 1 -->
+  <section id="l1">
+    <h2>Level 1. Single notes</h2>
+    <p>Alternate picking: down-up-down-up. That's the basis of speed. Practise with a metronome —
+    slow and clean beats fast and messy.</p>
+    <div class="task"><label><input type="checkbox" data-task id="t1_0"> The 1-2-3-4 exercise on the low E string</label><span class="hint">Finger 1 on fret 1, 2 on fret 2, 3 on fret 3, 4 on fret 4.</span></div>
+    <div class="task"><label><input type="checkbox" data-task id="t1_1"> The same 1-2-3-4 on all six strings</label></div>
+    <div class="task"><label><input type="checkbox" data-task id="t1_2"> Play to the <a href="basics.html#metro">metronome</a> at 60, strict down-up picking</label></div>
+    <p class="muted"><em>Done when:</em> I can play 1-2-3-4 evenly to a metronome at 70.</p>
+  </section>
+
+  <!-- Level 2 -->
+  <section id="l2">
+    <h2>Level 2. Power chords</h2>
+    <p>A power chord is two notes (the root and the fifth). One shape moves all over the neck.
+    Palm-muting — rest the edge of your right palm by the bridge and the sound becomes muffled and heavy.</p>
+    <div class="task"><label><input type="checkbox" data-task id="t2_0"> Fret E5 and A5 cleanly</label><span class="hint">Shapes are on the <a href="chords.html">Chords</a> page.</span></div>
+    <div class="task"><label><input type="checkbox" data-task id="t2_1"> Move the shape along the low E: fret 3 → 5 → 7</label></div>
+    <div class="task"><label><input type="checkbox" data-task id="t2_2"> Play palm-muted eighth notes on one chord</label></div>
+    <p class="muted"><em>Done when:</em> I can hold a steady rhythm with power chords.</p>
+  </section>
+
+  <!-- Level 3 -->
+  <section id="l3">
+    <h2>Level 3. Open chords</h2>
+    <p>The main shapes: Em, E, Am, A, D, G, C. Changes get easier when there's a shared "anchor" finger.
+    Simple principle: slow and accurate first, speed comes later. Basic strum: ↓ ↓↑ ↑↓↑.</p>
+    <div class="task"><label><input type="checkbox" data-task id="t3_0"> Learn Em, E, Am, A</label></div>
+    <div class="task"><label><input type="checkbox" data-task id="t3_1"> Learn D, G, C</label></div>
+    <div class="task"><label><input type="checkbox" data-task id="t3_2"> Change two chords back and forth, in time</label></div>
+    <div class="task"><label><input type="checkbox" data-task id="t3_3"> Play a simple song on 3–4 chords</label><span class="hint">Find a song online with chords like Am C G or G D C.</span></div>
+    <p class="muted"><em>Done when:</em> I played a song with a strum from start to finish.</p>
+  </section>
+
+  <!-- Level 4 -->
+  <section id="l4">
+    <h2>Level 4. Barre chords</h2>
+    <p>A barre — your index finger presses all the strings on one fret at once, and the other fingers
+    build an E or A shape. It won't work right away, and that's normal.</p>
+    <div class="task"><label><input type="checkbox" data-task id="t4_0"> Play F (barre)</label><span class="hint">Don't squeeze harder — roll the finger onto its bony side and move your elbow back.</span></div>
+    <div class="task"><label><input type="checkbox" data-task id="t4_1"> Play Bm</label></div>
+    <div class="task"><label><input type="checkbox" data-task id="t4_2"> Move the barre shape along the neck (F → G → A)</label></div>
+    <p class="muted"><em>Done when:</em> F rings on all strings.</p>
+  </section>
+
+  <!-- Level 5 -->
+  <section id="l5">
+    <h2>Level 5. Pentatonic and soloing</h2>
+    <p>The minor pentatonic, box 1 (A minor, from the 5th fret) is your "map" for soloing
+    (diagram on the <a href="chords.html#pent">Chords</a> page). Expression comes from techniques:
+    bends, hammer-ons and pull-offs.</p>
+    <div class="task"><label><input type="checkbox" data-task id="t5_0"> Learn box 1 up and down</label></div>
+    <div class="task"><label><input type="checkbox" data-task id="t5_1"> Do hammer-ons and pull-offs on frets 5–7</label></div>
+    <div class="task"><label><input type="checkbox" data-task id="t5_2"> Bend a string up to the pitch of the next note</label></div>
+    <div class="task"><label><input type="checkbox" data-task id="t5_3"> Play a short lick of 4–5 notes</label></div>
+    <p class="muted"><em>Done when:</em> I can play box 1 from memory and bend cleanly.</p>
+  </section>
+
+  <!-- Level 6 -->
+  <section id="l6">
+    <h2>Level 6. Putting it together</h2>
+    <p>Over chords in one key you play one pentatonic (for example, C major / A minor → A minor pentatonic).
+    A good solo is short phrases with pauses between them. Silence matters as much as the notes.</p>
+    <div class="task"><label><input type="checkbox" data-task id="t6_0"> Alternate 4 bars of chords and 4 bars of soloing</label></div>
+    <div class="task"><label><input type="checkbox" data-task id="t6_1"> Improvise over a backing track (search YouTube for "A minor backing track")</label></div>
+    <div class="task"><label><input type="checkbox" data-task id="t6_2"> Record yourself on your phone and listen back</label></div>
+    <p class="muted"><em>Done when:</em> I can move from rhythm to solo without stopping.</p>
+  </section>
+</main>
+
+<footer>Ninja Jem — a student project.</footer>
+
+<script>
+  var boxes = document.querySelectorAll("input[data-task]");
+  var prog = {};
+  try { prog = JSON.parse(localStorage.getItem("nj_progress") || "{}"); } catch (e) { prog = {}; }
+
+  function refresh() {
+    var n = 0;
+    boxes.forEach(function (b) { if (b.checked) n++; });
+    document.getElementById("count").textContent = n + " / " + boxes.length;
+  }
+  boxes.forEach(function (b) {
+    if (prog[b.id]) b.checked = true;
+    b.addEventListener("change", function () {
+      prog[b.id] = b.checked;
+      localStorage.setItem("nj_progress", JSON.stringify(prog));
+      refresh();
+    });
+  });
+  refresh();
+</script>
+<script src="app.js"></script>
+</body>
+</html>

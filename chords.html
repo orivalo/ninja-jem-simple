@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chords — Ninja Jem</title>
+<link rel="stylesheet" href="style.css">
+<script>try{if(localStorage.getItem("nj_theme")==="dark")document.documentElement.setAttribute("data-theme","dark");}catch(e){}</script>
+</head>
+<body>
+<header>
+  <div class="bar container">
+    <a href="index.html" class="brand">Ninja Jem</a>
+    <div class="menu">
+      <a href="index.html">Home</a>
+      <a href="learn.html">Lessons</a>
+      <a href="chords.html" class="active">Chords</a>
+      <a href="basics.html">Basics</a>
+      <a href="notes.html">Notes</a>
+      <a href="about.html">About</a>
+      <button id="theme" class="themebtn" type="button">Dark</button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Chords and scales</h1>
+
+  <h2>How to read a chord</h2>
+  <p>Six numbers are the six strings left to right, from the thick <span class="mono">E</span> to the thin <span class="mono">e</span>.
+  <span class="mono">x</span> — don't play the string, <span class="mono">0</span> — open string, a number — the fret.</p>
+  <p class="muted">For example, <span class="mono">x 3 2 0 1 0</span> (a C chord): don't play the sixth string, on the fifth press fret 3, and so on.</p>
+
+  <h2>Open chords</h2>
+  <table>
+    <tr><th>Chord</th><th>E A D G B e</th></tr>
+    <tr><td>Em</td><td class="mono">0 2 2 0 0 0</td></tr>
+    <tr><td>E</td><td class="mono">0 2 2 1 0 0</td></tr>
+    <tr><td>Am</td><td class="mono">x 0 2 2 1 0</td></tr>
+    <tr><td>A</td><td class="mono">x 0 2 2 2 0</td></tr>
+    <tr><td>Dm</td><td class="mono">x x 0 2 3 1</td></tr>
+    <tr><td>D</td><td class="mono">x x 0 2 3 2</td></tr>
+    <tr><td>G</td><td class="mono">3 2 0 0 0 3</td></tr>
+    <tr><td>C</td><td class="mono">x 3 2 0 1 0</td></tr>
+  </table>
+
+  <h2>Barre chords</h2>
+  <table>
+    <tr><th>Chord</th><th>E A D G B e</th><th>Note</th></tr>
+    <tr><td>F</td><td class="mono">1 3 3 2 1 1</td><td>barre on fret 1</td></tr>
+    <tr><td>Bm</td><td class="mono">x 2 4 4 3 2</td><td>barre on fret 2</td></tr>
+  </table>
+
+  <h2>Power chords</h2>
+  <table>
+    <tr><th>Chord</th><th>E A D G B e</th></tr>
+    <tr><td>E5</td><td class="mono">0 2 2 x x x</td></tr>
+    <tr><td>A5</td><td class="mono">x 0 2 2 x x</td></tr>
+    <tr><td>G5</td><td class="mono">3 5 5 x x x</td></tr>
+  </table>
+  <p class="muted">The power-chord shape is always the same — you move it along the neck to get different chords.</p>
+
+  <h2 id="pent">Minor pentatonic — box 1</h2>
+  <p>A minor, from the 5th fret. The numbers are frets. Learn the shape, not the numbers.</p>
+  <pre>
+e |--5--8--
+B |--5--8--
+G |--5--7--
+D |--5--7--
+A |--5--7--
+E |--5--8--
+</pre>
+  <p class="muted">The root note (A) is on the 6th and 1st strings at the 5th fret. Start and end your phrases on it.</p>
+
+  <h2>Common chord progressions</h2>
+  <table>
+    <tr><th>Formula</th><th>Example (C major)</th><th>Where you hear it</th></tr>
+    <tr><td>I – IV – V</td><td class="mono">C · F · G</td><td>rock, blues, folk</td></tr>
+    <tr><td>I – V – vi – IV</td><td class="mono">C · G · Am · F</td><td>pop (very common)</td></tr>
+    <tr><td>vi – IV – I – V</td><td class="mono">Am · F · C · G</td><td>emotional pop/rock</td></tr>
+    <tr><td>12-bar blues</td><td class="mono">A · D · E</td><td>blues, rock'n'roll</td></tr>
+  </table>
+</main>
+
+<footer>Ninja Jem — a student project.</footer>
+<script src="app.js"></script>
+</body>
+</html>
